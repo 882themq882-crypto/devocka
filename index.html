@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#171525">
+  <meta name="description" content="Небольшая личная история о дружбе, тёплых моментах и человеке, который дорог.">
+  <title>Для девочки</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <section class="screen" id="gate" aria-labelledby="gate-title">
+    <div class="gate reveal visible">
+      <div class="eyebrow">маленький вопрос перед входом</div>
+      <div class="cup" aria-hidden="true">☕</div>
+      <h1 id="gate-title">Привет!</h1>
+      <p class="subtitle">Прежде чем открыть эту маленькую историю о дружбе, нужно вспомнить одну важную деталь.</p>
+      <div class="steps" id="steps">вопрос 1 из 3</div>
+      <div class="question" id="question" aria-live="polite">Как я тебя впервые назвал?</div>
+      <form id="answerForm">
+        <label class="sr-only" for="answer">Ответ на вопрос</label>
+        <input id="answer" type="text" placeholder="Напиши свой ответ…" autocomplete="off" autocapitalize="none" enterkeyhint="go">
+        <button type="submit">Дальше</button>
+        <div class="error" id="error" aria-live="polite"></div>
+      </form>
+      <div class="gate-foot">только для тебя <span class="heart">♥</span></div>
+    </div>
+  </section>
+
+  <main id="main" class="hidden">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow reveal">небольшая история о важном человеке</div>
+        <h1 class="reveal">Девочка,<br>это о нашей дружбе</h1>
+        <p class="lead reveal">Иногда в жизни появляются люди, с которыми даже обычные моменты становятся особенными. И я хочу, чтобы ты знала: наша дружба для меня — именно такая вещь.</p>
+        <div class="scroll-hint reveal">листай ниже <span class="heart">♥</span><span class="scroll-line"></span></div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <section class="section reveal">
+      <div class="eyebrow">про простые вещи</div>
+      <h2>Дружба — это не про идеальность</h2>
+      <p>Всё началось с обедов, которые ты приносила в офис. Для тебя это была работа и заработок, а для меня они неожиданно стали началом чего-то важного: именно благодаря им мы впервые заговорили. Постепенно общение становилось всё более личным, и вот я уже сам приходил к тебе за обедами и ужинами. Позже начались прогулки, встречи и т.п. Так простая история о еде превратилась в долгие разговоры, а затем и в дружбу, которой я очень дорожу!</p>
+      <div class="quote">«Самые ценные люди — не те, кто постоянно рядом физически, а те, чьё присутствие чувствуешь даже на расстоянии».</div>
+    </section>
+
+    <section class="memory-invite reveal" aria-labelledby="memory-title">
+      <div class="memory-invite-copy">
+        <div class="eyebrow">маленькая коллекция дорогих мгновений</div>
+        <h2 id="memory-title">Некоторые моменты хочется пересматривать</h2>
+        <p>Фотографии и видео, которые сохранили частички наших встреч, улыбок и обычных дней.</p>
+      </div>
+      <button class="memory-open" id="openGallery" type="button">Вспомним некоторые моменты <span>♥</span></button>
+      <div class="memory-decoration" aria-hidden="true">✦</div>
+    </section>
+
+    <section class="section reveal" id="friendship-time">
+      <div class="eyebrow">с того самого дня</div>
+      <h2>Сколько длится наша дружба</h2>
+      <p>Каждая секунда этой истории уже часть наших воспоминаний.</p>
+      <div class="counter" aria-label="Время с начала дружбы">
+        <div class="time-unit"><strong id="years">0</strong><span>лет</span></div>
+        <div class="time-unit"><strong id="months">0</strong><span>месяцев</span></div>
+        <div class="time-unit"><strong id="days">0</strong><span>дней</span></div>
+        <div class="time-unit"><strong id="hours">0</strong><span>часов</span></div>
+        <div class="time-unit"><strong id="minutes">0</strong><span>минут</span></div>
+        <div class="time-unit"><strong id="seconds">0</strong><span>секунд</span></div>
+      </div>
+      <div class="counter-note">И пусть впереди будет ещё много хороших моментов <span class="heart">♥</span></div>
+    </section>
+
+    <section class="section reveal">
+      <div class="eyebrow">то, что хочется сохранить</div>
+      <h2>Из чего складывается наша дружба</h2>
+      <div class="card-grid">
+        <article class="card"><div class="emoji">☕</div><h3>Свои моменты</h3><p>Даже маленькие привычки и общие воспоминания со временем становятся чем-то по-настоящему дорогим.</p></article>
+        <article class="card"><div class="emoji">🤝</div><h3>Поддержка</h3><p>Знать, что есть человек, которому можно написать, рассказать о своём дне или просто поделиться мыслями.</p></article>
+        <article class="card"><div class="emoji">✨</div><h3>Искренность</h3><p>Не нужно притворяться кем-то другим. Хорошая дружба ценна именно тем, что в ней можно оставаться собой.</p></article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="eyebrow">от меня тебе</div>
+      <h2>Хочу сказать одну вещь</h2>
+      <p>Я не знаю, как именно всё сложится дальше и сколько новых событий нас ждёт. Но я искренне желаю тебе побольше счастливых дней, спокойствия, удачи и людей, рядом с которыми ты сможешь улыбаться по-настоящему. Спасибо тебе за то, что ты есть в моей жизни и за всё хорошее, что связано с нашей дружбой.</p>
+    </section>
+
+    <section class="section reveal">
+      <div class="eyebrow">моя благодарность</div>
+      <h2>Спасибо тебе и твоей семье</h2>
+      <p>Я очень благодарен тебе и твоей семье за поддержку, помощь и доброе отношение. Для меня это действительно много значит. Я не воспринимаю всё это как должное и хочу, чтобы ты знала: я ценю вашу доброту, ваше участие и то, что вы были рядом, когда это было важно. Спасибо вам от всего сердца.</p>
+      <div class="quote">«Некоторые поступки не забываются. Особенно те, за которыми стоят искреннее желание помочь и человеческое тепло».</div>
+    </section>
+
+    <section class="section reveal">
+      <div class="eyebrow">пусть это будет только начало</div>
+      <h2>Ещё много хорошего впереди</h2>
+      <p>Мне хочется, чтобы у нас оставались поводы списываться, делиться новостями, смеяться над всякими мелочами и поддерживать друг друга. Не обязательно каждый день и не обязательно по расписанию. Просто знать, что мы есть друг у друга, — уже немало.</p>
+      <div class="card-grid">
+        <article class="card"><div class="emoji">💬</div><h3>Разговоры</h3><p>Пусть всегда найдётся тема — важная или совершенно пустяковая, над которой можно посмеяться.</p></article>
+        <article class="card"><div class="emoji">🌍</div><h3>Та самая встреча</h3><p>Пусть однажды расстояния и обстоятельства перестанут иметь значение, и мы наконец увидимся.</p></article>
+        <article class="card"><div class="emoji">☀️</div><h3>Новые моменты</h3><p>Пусть впереди будут тёплые воспоминания, неожиданные радости и хорошие новости.</p></article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="eyebrow">из маленьких вещей складывается большое</div>
+      <h2>Пусть у нас остаётся своё</h2>
+      <p>Не все важные моменты выглядят как что-то грандиозное. Иногда это короткое сообщение, смешная история посреди обычного дня, чашка кофе или вопрос «как ты?». Именно такие мелочи со временем становятся тёплыми воспоминаниями. И я надеюсь, что у нас впереди будет ещё немало таких моментов.</p>
+      <div class="quote">«Хорошая дружба не требует ежедневных доказательств. Она просто остаётся чем-то настоящим, к чему приятно возвращаться».</div>
+    </section>
+
+    <section class="section reveal jar-section">
+      <div class="eyebrow">маленький подарок</div>
+      <h2>Баночка пожеланий на 2027</h2>
+      <p>Нажми на баночку и достань записку. Внутри их двенадцать — по одной на каждый месяц.</p>
+      <button class="jar" id="jar" type="button" aria-label="Достать пожелание из баночки">
+        <span class="jar-lid"></span>
+        <span class="jar-glass"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="jar-label">2027 ♥</span>
+      </button>
+      <div class="note" id="note" aria-live="polite">Первая записка ждёт тебя</div>
+      <div class="note-count" id="noteCount">осталось 12 из 12</div>
+    </section>
+
+    <section class="final reveal">
+      <div class="eyebrow">и напоследок</div>
+      <h2>В 2027 году<br>я буду ждать тебя в своей жизни.</h2>
+      <p>Неважно, сколько времени пройдёт и сколько всего изменится. Мне бы хотелось, чтобы в новом году для нас нашлось место — для общения, новых воспоминаний, смеха и нашей дружбы. Буду рад, если ты останешься частью моей истории.</p>
+      <div class="signature">Твой друг <span class="heart">♥</span></div>
+    </section>
+    <footer>
+      <p class="footer-message">И ещё кое-что: я обязательно жду нашей встречи в жизни. И неважно, где она состоится на самом деле — в каком городе или месте. Главное, чтобы однажды мы смогли увидеться и разделить этот момент.</p>
+      <span>Сделано с теплом — специально для девочки <span class="heart">♥</span></span>
+    </footer>
+  </main>
+
+  <div class="gallery-overlay" id="galleryOverlay" aria-hidden="true">
+    <section class="gallery-dialog" role="dialog" aria-modal="true" aria-labelledby="galleryHeading">
+      <header class="gallery-header">
+        <div>
+          <div class="eyebrow">наши фотографии и видео</div>
+          <h2 id="galleryHeading">Вспомним некоторые моменты</h2>
+          <p>Одна длинная лента наших моментов. Листай её слева направо — от кадра к кадру.</p>
+        </div>
+        <button class="icon-button" id="closeGallery" type="button" aria-label="Закрыть галерею">×</button>
+      </header>
+      <div class="gallery-grid" id="galleryGrid">
+        <button class="media-tile portrait" type="button" data-type="image" data-src="assets/photos/photo_2026-01-08_02-51-58.jpg" aria-label="Открыть: Букет красных роз">
+          <img src="assets/photos/photo_2026-01-08_02-51-58.jpg" alt="Букет красных роз" loading="lazy"><span class="media-caption">Букет красных роз</span>
+        </button>
+        <button class="media-tile portrait" type="button" data-type="image" data-src="assets/photos/photo_2026-01-08_02-52-12.jpg" aria-label="Открыть: Ещё немного роз">
+          <img src="assets/photos/photo_2026-01-08_02-52-12.jpg" alt="Ещё немного роз" loading="lazy"><span class="media-caption">Ещё немного роз</span>
+        </button>
+        <button class="media-tile portrait" type="button" data-type="image" data-src="assets/photos/photo_2026-01-16_18-52-55.jpg" aria-label="Открыть: Цветы и улыбка">
+          <img src="assets/photos/photo_2026-01-16_18-52-55.jpg" alt="Цветы и улыбка" loading="lazy"><span class="media-caption">Цветы и улыбка</span>
+        </button>
+        <button class="media-tile portrait video-tile" type="button" data-type="video" data-src="assets/videos/video_2026-12-08_22-15-40.mp4" data-poster="assets/posters/video_2026-12-08_22-15-40.jpg" aria-label="Воспроизвести: С букетом">
+          <img src="assets/posters/video_2026-12-08_22-15-40.jpg" alt="С букетом" loading="lazy"><span class="play-mark" aria-hidden="true"><span>▶</span></span><span class="media-caption">Букетов много не бывает!</span><span class="media-kind">ВИДЕО</span>
+        </button>
+        <button class="media-tile portrait video-tile" type="button" data-type="video" data-src="assets/videos/video_2026-12-08_22-16-21.mp4" data-poster="assets/posters/video_2026-12-08_22-16-21.jpg" aria-label="Воспроизвести: Вечер в кафе">
+          <img src="assets/posters/video_2026-12-08_22-16-21.jpg" alt="Вечер в кафе" loading="lazy"><span class="play-mark" aria-hidden="true"><span>▶</span></span><span class="media-caption">Вечер в кафе</span><span class="media-kind">ВИДЕО</span>
+        </button>
+        <button class="media-tile landscape" type="button" data-type="image" data-src="assets/photos/photo_2026-05-17_22-14-13.jpg" aria-label="Открыть: Кофейная пауза">
+          <img src="assets/photos/photo_2026-05-17_22-14-13.jpg" alt="Кофейная пауза" loading="lazy"><span class="media-caption">Кофейная пауза</span>
+        </button>
+        <button class="media-tile portrait" type="button" data-type="image" data-src="assets/photos/photo_2026-03-30_23-19-23.jpg" aria-label="Открыть: Маленькое отражение">
+          <img src="assets/photos/photo_2026-03-30_23-19-23.jpg" alt="Маленькое отражение" loading="lazy"><span class="media-caption">Маленькое отражение</span>
+        </button>
+        <button class="media-tile portrait" type="button" data-type="image" data-src="assets/photos/photo_2026-04-11_19-49-57.jpg" aria-label="Открыть: Домашний уют">
+          <img src="assets/photos/photo_2026-04-11_19-49-57.jpg" alt="Домашний уют" loading="lazy"><span class="media-caption">Я не мог это не добавить!</span>
+        </button>
+        <button class="media-tile landscape" type="button" data-type="image" data-src="assets/photos/photo_2026-05-19_23-18-13.jpg" aria-label="Открыть: Огни вечернего города">
+          <img src="assets/photos/photo_2026-05-19_23-18-13.jpg" alt="Огни вечернего города" loading="lazy"><span class="media-caption">Огни вечернего города</span>
+        </button>
+        <button class="media-tile portrait" type="button" data-type="image" data-src="assets/photos/photo_2026-05-19_23-18-13 (2).jpg" aria-label="Открыть: Вместе в кадре">
+          <img src="assets/photos/photo_2026-05-19_23-18-13 (2).jpg" alt="Вместе в кадре" loading="lazy"><span class="media-caption">Незабываемая прогулка</span>
+        </button>
+        <button class="media-tile portrait video-tile" type="button" data-type="video" data-src="assets/videos/doc_2026-12-08_22-18-13.mp4" data-poster="assets/posters/doc_2026-12-08_22-18-13.jpg" aria-label="Воспроизвести: За уютным столом">
+          <img src="assets/posters/doc_2026-12-08_22-18-13.jpg" alt="За уютным столом" loading="lazy"><span class="play-mark" aria-hidden="true"><span>▶</span></span><span class="media-caption">За уютным столом</span><span class="media-kind">ВИДЕО</span>
+        </button>
+        <button class="media-tile portrait" type="button" data-type="image" data-src="assets/photos/photo_2026-12-08_22-18-58.jpg" aria-label="Открыть: Нежные цветы">
+          <img src="assets/photos/photo_2026-12-08_22-18-58.jpg" alt="Нежные цветы" loading="lazy"><span class="media-caption">Нежные цветы</span>
+        </button>
+         <button class="media-tile portrait" type="button" data-type="image" data-src="assets/photos/photo_2026-08-14_22-49-33.jpg" aria-label="Открыть: Тот самый кадр">
+          <img src="assets/photos/photo_2026-08-14_22-49-33.jpg" alt="Тот самый кадр" loading="lazy"><span class="media-caption">Вот тут у меня грустные глаза?</span>
+        </button>
+        <button class="media-tile portrait video-tile" type="button" data-type="video" data-src="assets/videos/video_2026-12-08_22-15-25.mp4" data-poster="assets/posters/video_2026-12-08_22-15-25.jpg" aria-label="Воспроизвести: Наше отражение">
+          <img src="assets/posters/video_2026-12-08_22-15-25.jpg" alt="Наше отражение" loading="lazy"><span class="play-mark" aria-hidden="true"><span>▶</span></span><span class="media-caption">Наше отражение</span><span class="media-kind">ВИДЕО</span>
+        </button>
+        <button class="media-tile portrait video-tile" type="button" data-type="video" data-src="assets/videos/video_2026-12-08_22-15-13.mp4" data-poster="assets/posters/video_2026-12-08_22-15-13.jpg" aria-label="Воспроизвести: Вечерняя прогулка">
+          <img src="assets/posters/video_2026-12-08_22-15-13.jpg" alt="Вечерняя прогулка" loading="lazy"><span class="play-mark" aria-hidden="true"><span>▶</span></span><span class="media-caption">Последний день</span><span class="media-kind">ВИДЕО</span>
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <div class="viewer" id="viewer" aria-hidden="true">
+    <button class="icon-button viewer-close" id="closeViewer" type="button" aria-label="Закрыть просмотр">×</button>
+    <div class="viewer-content" id="viewerContent"></div>
+    <nav class="viewer-nav" aria-label="Листать кадры">
+      <button class="icon-button" id="prevMedia" type="button" aria-label="Предыдущий кадр">‹</button>
+      <span id="viewerCount" aria-live="polite"></span>
+      <button class="icon-button" id="nextMedia" type="button" aria-label="Следующий кадр">›</button>
+    </nav>
+  </div>
+</body>
+</html>
